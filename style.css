@@ -1,0 +1,144 @@
+/* Base Style */
+body {
+    background-color: #f4f7fb;
+    color: #102040;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Header style */
+.header {
+    background-color: #3157c9;
+    color: white;
+    padding: 25px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+}
+
+.header a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* General section style */
+.section {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    border: 1px solid #d9e2f3;
+    border-radius: 12px;
+    max-width: 700px; /* لضبط عرض المحتوى وجعله مرتباً عمودياً */
+}
+
+/* Hero section */
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #102040;
+}
+
+.hero h3 {
+    color: #3157c9;
+}
+
+/* About Me Styles */
+blockquote {
+    font-style: italic;
+    background-color: #f4f7fb;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #3157c9;
+    border-radius: 4px;
+}
+
+/* Skills & Projects Alignment */
+.text-left {
+    text-align: left;
+}
+
+.skills-list {
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+.project-card {
+    border: 1px solid #d9e2f3;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #fafbfc;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #3157c9;
+}
+
+.project-card a {
+    color: #3157c9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contact Me Styles (Form) */
+.contact-form {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d9e2f3;
+    border-radius: 6px;
+    box-sizing: border-box; /* لضمان عدم خروج الحقول عن الإطار */
+    font-size: 14px;
+}
+
+/* ID Selector Requirement */
+#message {
+    resize: vertical;
+}
+
+.btn-submit {
+    background-color: #3157c9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Footer Style */
+.footer {
+    background-color: #102040;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1>Ahmed Ali</h1>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="section hero">
+        <img src="images/profile.png" alt="Profile Photo">
+        <h2>Hello, I'm Ahmed Ali</h2>
+        <h3>Web Developer</h3>
+        <p>
+            I am a computer science student who is passionate about 
+            web development and building simple and useful websites.
+        </p>
+    </div>
+
+    <!-- 1) About Me Section -->
+    <div id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a student of <strong>computer science</strong>. I enjoy learning new things and turning ideas into real websites. 
+            I like <mark>clean designs</mark> and writing code.
+        </p>
+        <blockquote>
+            "The expert in anything was once a beginner."
+        </blockquote>
+    </div>
+
+    <!-- 2) My Skills Section -->
+    <div id="skills" class="section text-left">
+        <h2>My Skills</h2>
+        <ul class="skills-list">
+            <li>HTML - 90%</li>
+            <li>CSS - 75%</li>
+            <li>Git & GitHub - 70%</li>
+        </ul>
+    </div>
+
+    <!-- 3) My Projects Section -->
+    <div id="projects" class="section text-left">
+        <h2>My Projects</h2>
+        
+        <div class="project-card">
+            <h3>Personal Website</h3>
+            <p>A simple personal website built with HTML and CSS.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Campus Page</h3>
+            <p>A static webpage about my university using HTML.</p>
+            <a href="#">View Project</a>
+        </div>
+    </div>
+
+    <!-- 4) Contact Me Section -->
+    <div id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form action="#" method="POST" class="contact-form">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+            <input type="submit" value="Send Message" class="btn-submit">
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2026 Ahmed Ali. All rights reserved.</p>
+    </div>
+
+</body>
+</html>
